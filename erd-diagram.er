@@ -1,0 +1,91 @@
+[donation_requests] {}
+*+id {label: "integer, not null"}
++user_id {label: "integer, not null"}
+title {label: "string, not null"}
+description {label: "text, not null"}
+category {label: "string, not null"}
+target_amount {label: "numeric, not null"}
+current_amount {label: "numeric, not null"}
+status {label: "string, not null"}
+created_at {label: "datetime, null"}
+updated_at {label: "datetime, null"}
+
+[donations] {}
+*id {label: "integer, not null"}
++donation_request_id {label: "integer, not null"}
++donor_id {label: "integer, not null"}
+amount {label: "numeric, not null"}
+message {label: "text, null"}
+created_at {label: "datetime, null"}
+updated_at {label: "datetime, null"}
+
+[identity_verifications] {}
+*+id {label: "integer, not null"}
++user_id {label: "integer, not null"}
+status {label: "string, not null"}
+rejection_reason {label: "text, null"}
++reviewed_by {label: "integer, null"}
+reviewed_at {label: "datetime, null"}
+created_at {label: "datetime, null"}
+updated_at {label: "datetime, null"}
+
+[media] {}
+*id {label: "integer, not null"}
++model_type {label: "string, not null"}
++model_id {label: "integer, not null"}
+uuid {label: "string, null"}
+collection_name {label: "string, not null"}
+name {label: "string, not null"}
+file_name {label: "string, not null"}
+mime_type {label: "string, null"}
+disk {label: "string, not null"}
+conversions_disk {label: "string, null"}
+size {label: "integer, not null"}
+manipulations {label: "text, not null"}
+custom_properties {label: "text, not null"}
+generated_conversions {label: "text, not null"}
+responsive_images {label: "text, not null"}
+order_column {label: "integer, null"}
+created_at {label: "datetime, null"}
+updated_at {label: "datetime, null"}
+
+[notifications] {}
+
+[personal_access_tokens] {}
+*id {label: "integer, not null"}
++tokenable_type {label: "string, not null"}
++tokenable_id {label: "integer, not null"}
+name {label: "text, not null"}
+token {label: "string, not null"}
+abilities {label: "text, null"}
+last_used_at {label: "datetime, null"}
+expires_at {label: "datetime, null"}
+created_at {label: "datetime, null"}
+updated_at {label: "datetime, null"}
+
+[users] {}
+*+id {label: "integer, not null"}
+name {label: "string, not null"}
+email {label: "string, not null"}
+email_verified_at {label: "datetime, null"}
+password {label: "string, not null"}
+remember_token {label: "string, null"}
+current_team_id {label: "integer, null"}
+profile_photo_path {label: "string, null"}
+created_at {label: "datetime, null"}
+updated_at {label: "datetime, null"}
+two_factor_secret {label: "text, null"}
+two_factor_recovery_codes {label: "text, null"}
+two_factor_confirmed_at {label: "datetime, null"}
+phone {label: "string, null"}
+birth_date {label: "date, null"}
+is_admin {label: "tinyint(1), not null"}
+
+donation_requests 1--* donations
+donation_requests 1--* media
+donation_requests 1--* users
+donations 1--* users
+identity_verifications 1--* media
+identity_verifications 1--* users
+notifications 1--* users
+personal_access_tokens 1--* users

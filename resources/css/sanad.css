@@ -1,0 +1,433 @@
+:root{
+  --bodyfont :#4CAF50 ;
+  --orange :#F47824;
+  --black:#0000;
+  --white:#F5F5F5;
+}
+
+body {
+  font-family: 'Cairo', 'Noto Kufi Arabic', Arial, sans-serif;
+  background-color: #ffffff;
+  color: #333;
+}
+
+/* دعم الاتجاه RTL/LTR */
+[dir="rtl"] {
+  text-align: right;
+}
+
+[dir="ltr"] {
+  text-align: left;
+}
+
+/* تعديلات للغة الإنجليزية */
+[lang="en"] {
+  font-family: 'Arial', sans-serif;
+}
+
+[lang="en"] .navbar-nav {
+  direction: ltr;
+}
+
+[lang="en"] .lang-switch {
+  direction: ltr;
+}
+
+.containar {
+  width: 90%;
+  margin: auto;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+}
+
+html{
+  font-family: system-ui, -apple-system;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+*,*::before, *::after{
+  box-sizing: inherit;
+}
+
+a{
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+button{
+  transition: 0.2s;
+}
+
+button:active , a:active{
+  scale: 0.9;
+}
+
+button:hover , a:hover{
+  cursor: pointer;
+}
+
+li{
+  list-style: none;
+}
+
+/* start header */
+
+/* الأزرار */
+.donate-btn-green {
+  background-color: #4CAF50;
+  color: white;
+  border-radius: 20px;
+  padding: 8px 20px;
+  font-weight: bold;
+  border: none;
+}
+
+/* زر تبرع متفاعل */
+.donate-btn-green:hover {
+  background-color: #218838 !important;
+  box-shadow: 0 4px 15px rgba(0, 128, 0, 0.3);
+  color: white;
+}
+
+.donate-btn-orange {
+  background-color: #F47824;
+  color: white;
+  border-radius: 20px;
+  padding: 10px 24px;
+  font-weight: bold;
+  border: none;
+}
+
+/* زر تبرع متفاعل */
+.donate-btn-orange:hover {
+  background-color: #eb792e !important;
+  box-shadow: 0 4px 15px rgba(0, 128, 0, 0.3);
+  color: white;
+}
+
+/* اللغة */
+.lang-switch .lang {
+  text-decoration: none;
+  color: #888;
+  font-weight: 500;
+}
+
+.lang-switch .lang.active {
+  color: #000;
+  font-weight: 700;
+}
+
+/* القائمة */
+.nav-link.active {
+  color: #4CAF50 !important;
+  font-weight: bold;
+}
+
+.navbar-nav .nav-item {
+  padding-right: 0.5rem;
+  padding-left: 0.5rem;
+  font-size: 18px;
+}
+/* end header */
+
+/* start hero */
+/* الصور */
+img {
+  object-fit: cover;
+}
+
+.image-stack-2 {
+  position: relative;
+  width: 100%;
+  height: 350px;
+}
+
+.stack-img {
+  position: absolute;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px #4caf4c7c;
+  border: 3px solid #000;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.stack-img.img1 {
+  top: 0;
+  left: 0;
+  width: 65%;
+  height: 65%;
+  z-index: 2;
+}
+
+.stack-img.img2 {
+  top: 20%;
+  left: 30%;
+  width: 70%;
+  height: 70%;
+  z-index: 1;
+}
+
+/* تأثير عند مرور الماوس */
+.stack-img:hover {
+  transform: scale(1.03);
+}
+
+/* خلفية قسم الهبوط */
+.hero-section {
+  background:  #4caf4c21 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-section .container {
+  position: relative;
+  z-index: 1;
+}
+
+/* استجابة للموبايل */
+@media (max-width: 768px) {
+  .image-stack-2 {
+    height: auto;
+  }
+
+  .stack-img.img1 {
+    position: relative;
+    width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+  }
+  .stack-img.img2 {
+    display: none;
+  }
+}
+
+/* استجابة للجوال */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 1.3rem;
+  }
+
+  .donate-btn-orange,
+  .donate-btn-green {
+    width: 90%;
+  }
+
+  .navbar .nav-link {
+    text-align: center;
+  }
+}
+/* end hero */
+
+/* إزالة أي حدود جانبية */
+.custom-card {
+  min-height: 270px;
+  padding-bottom: 60px;
+  overflow: hidden;
+}
+
+/* استجابة للجوال */
+@media (max-width: 768px) {
+  .no-img {
+    display: none;
+  }
+}
+
+/* =====   postttttt ===== */
+.card-img-top {
+  height: 220px;
+  object-fit: cover;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+  transition: transform 0.5s ease-in-out;
+}
+
+.card:hover .card-img-top {
+  transform: scale(1.03);
+}
+
+.badge-position {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  padding: 5px 12px;
+  font-size: 14px;
+}
+
+.btn-details {
+  background-color: #1e1e1e;
+  color: white;
+  border-radius: 20px;
+  padding: 6px 18px;
+  font-size: 14px;
+}
+
+.progress {
+  height: 6px;
+  background-color: #eee;
+  border-radius: 10px;
+}
+
+.progress-bar {
+  border-radius: 10px;
+  background: linear-gradient(to left, #f08a24, #ffbe58);
+}
+
+.card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+  position: relative;
+  transition: transform 0.3s;
+  background-color: #fff;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.goal-text {
+  font-size: 14px;
+  color: #555;
+}
+
+.swiper {
+  padding-bottom: 60px;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  background-color: #f08a24;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  color: white;
+}
+
+.swiper-button-next::after,
+.swiper-button-prev::after {
+  font-size: 18px;
+}
+
+@media (max-width: 768px) {
+  .swiper-button-next,
+  .swiper-button-prev {
+    display: none;
+  }
+}
+
+.swiper-pagination-bullet {
+  background-color: #ccc;
+  opacity: 1;
+}
+
+.swiper-pagination-bullet-active {
+  background-color: #f08a24;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  color: #ff914d;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  background-color: white;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+/* =====   enddddd posttttt  ===== */
+
+/* ===== قسم تواصل معنا ===== */
+.contact-section {
+  padding: 60px 0;
+  text-align: center;
+  background:  #4caf4c21 100%;
+}
+
+.contact-section h5 {
+  color: #7D7D7D;
+  font-weight: 600;
+}
+
+.contact-form {
+  background-color: rgba(255, 255, 255, 0.88);
+  border-radius: 12px;
+  padding: 40px;
+  max-width: 600px;
+  margin: auto;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.03);
+  backdrop-filter: blur(4px);
+}
+
+.form-control {
+  border-radius: 4px;
+  font-size: 0.95rem;
+  background-color: #4caf4f2b;
+}
+
+.btn-send {
+  background-color: #F47824;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  padding: 5px 50px;
+  font-size: 1rem;
+}
+
+.btn-send:hover {
+  background-color: #e27a10;
+}
+/* end  */
+
+/* Navbar dropdown items alignment */
+.dropdown-menu .dropdown-item{
+  text-align: justify !important;
+}
+
+/* ===== فوتر ===== */
+.footer-custom {
+  background-color: #000;
+  color: white;
+  padding: 20px 0;
+}
+
+.social-icon {
+  background-color: #61B742;
+  color: white;
+  width: 35px;
+  height: 35px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+  transform: scale(1.2);
+  background-color: #4d9934;
+}
+
+.footer-link {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+  color: #61B742;
+}
+
+@media (max-width: 768px) {
+  .footer-custom .row > div {
+    text-align: center !important;
+    margin-bottom: 10px;
+  }
+}
+/* end  */

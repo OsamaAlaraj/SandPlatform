@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+   <!-- font link -->
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+   <!--link font awseme-->
+   <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v6.4.2/css/all.css">
+   <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v6.4.2/css/sharp-solid.css">
+   <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v6.4.2/css/sharp-regular.css">
+   <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v6.4.2/css/sharp-light.css">
+   <!--anmation libliree-->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+   <!-- bootstrap link -->
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet"
+       integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" crossorigin="anonymous">
+         <!-- مكتبة الحركة -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <!-- أيقونات Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+   <!-- swipe lick css -->
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+
+
+   <!-- link css -->
+   <link rel="stylesheet" href="../CSS/globle.css">
+   <link rel="stylesheet" href="../CSS/style.css">
+  <title>Document</title>
+</head>
+<body>
+
+
+  <!-- ============================= start heder ======================== -->
+
+<!-- شريط التنقل -->
+<nav class="py-3 bg-white shadow-sm navbar navbar-expand-lg">
+  <div class="container d-flex justify-content-between align-items-center">
+
+    <!-- الشعار -->
+    <a class="navbar-brand fw-bold text-success" href="#">
+      <img src="../IMG/image 8.png" alt="الشعار">
+    </a>
+
+    <!-- القائمة -->
+    <div class="collapse navbar-collapse justify-content-center" id="mainNav">
+      <ul class="mb-2 navbar-nav mb-lg-0">
+        <li class="px-2 nav-item"><a class="nav-link active" href="#" data-page="home">الرئيسية</a></li>
+        <li class="px-2 nav-item"><a class="nav-link" href="#hero-section" data-page="about">عن ساند</a></li>
+        <li class="px-2 nav-item"><a class="nav-link" href="#" data-page="goals">أهدافنا</a></li>
+        <li class="px-2 nav-item"><a class="nav-link" href="#contact-section" data-page="contact">تواصل معنا</a></li>
+      </ul>
+    </div>
+
+    <!-- اللغة + زر التبرع -->
+    <div class="gap-3 d-flex align-items-center">
+      <a href="../HTML/donate.html">
+        <button class="btn donate-btn-green"> <img src="../IMG/Layer_1.png" alt="">
+        تبرع الآن</button>
+      </a>
+      <span class="lang-switch">
+        <a href="#" class="lang active" data-lang="ar">AR</a> |
+        <a href="#" class="lang" data-lang="en">EN</a>
+      </span>
+    </div>
+
+    <!-- زر التبديل للموبايل -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+  </div>
+</nav>
+<!-- ============================== end heder ============================ -->
+
+
+<!--  ================================= start hero ====================== -->
+
+<!-- قسم الهبوط -->
+<section class="py-5 hero-section" id="hero-section">
+  <div class="container">
+    <div class="row flex-column-reverse flex-md-row align-items-center gy-4">
+      <!-- النص -->
+      <div class="col-md-6">
+        <h1 class="fs-4 fs-md-3 lh-lg">
+          "ساند — منصة تبرع شفافة وآمنة تربط بين أصحاب الخير وذوي الحاجة بكرامة وإنسانية"
+        </h1>
+        <p class="mt-3 fs-5">مع ساند، يصل تبرعك إلى مستحقه الحقيقي، وتتابع أثره خطوة بخطوة.</p>
+        <button class="mt-3 btn donate-btn-orange"><img src="../IMG/Layer_1.png" alt="">
+          تبرع الآن</button>
+      </div>
+      <!-- الصور -->
+      <div class="col-md-6 position-relative">
+        <div class="image-stack-2">
+          <img src="../IMG/image 11.png" alt="صورة 1" class="stack-img img1">
+          <img src="../IMG/image 10.png" alt="صورة 2" class="stack-img img2">
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ====================================== end hero ============================================== -->
+
+
+ <!-- ===================================== قسم التبرع الآن =============================-->
+ <section class="p-5 text-center bg-white">
+  <div class="container" data-aos="fade-up" data-aos-duration="1000">
+    <p class="lead">
+      <strong class="text-success">ساند</strong> ليست مجرد منصة، بل مساعدة حقيقية لصناعة الخير وبدون عمولة. <br>
+      يعرض المحتاج قصته، ويختار المتبرع من يساعده، فيصل الخير إلى من يستحقه، بأكرم وجه ووضوح.
+    </p>
+    <a href="#" class="mt-3 btn btn-success btn-lg donate-btn-green">
+      <img src="../IMG/Layer_1.png" alt=""> تبرع الآن
+    </a>
+  </div>
+</section>
+<!--  ======================================= end ================================= -->
+
+
+ <!-- ================================قسم طالب المساعدة ================================ -->
+<section class="py-5" style="background:  #4caf4c21 100%;">
+  <div class="container" data-aos="fade-up" data-aos-duration="1000">
+    <div class="row justify-content-center">
+      <div class="col-lg-10">
+        <div class="gap-2 p-5 text-white rounded d-flex flex-column-reverse flex-md-row bg-dark position-relative align-items-center justify-content-between">
+
+           <!-- صورة الزخرفة -->
+           <img src="../IMG/Group 3 (1).png" alt="زخرفة" class="top-0 bottom-0 no-img position-absolute me-2 ms-0" style="width: 100px; margin-top: -12px;">
+          <!-- النص -->
+          <div>
+            <p class="mb-2 fs-5">" أنشئ حسابك وابدأ بطلب المساعدة بكل خصوصية "</p>
+            <p class="mb-3 small">تتيح لك ساند طلب عونك بكل إنسانية وخصوصية. نحن نعتني بكرامتك قبل المساعدة.</p>
+            <a href="#" class="btn btn-outline-light donate-btn-orange">إنشاء حساب</a>
+          </div>
+
+            <!--الصورةة -->
+            <div class="flex-shrink-0">
+              <img src="../IMG/image 12.png" alt="طفل يبتسم" class="rounded shadow img-fluid" style="max-height: 230px;">
+            </div>
+
+
+          <!-- صورة الزخرفة -->
+          <img src="../IMG/Group 2.png" alt="زخرفة" class="bottom-0 no-img position-absolute me-2 ms-0" style="width: 100px; margin-bottom: -12px;">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ========================================= end ================================================ -->
+
+  <!--====================================== قسم الداعمين ====================================-->
+  <section class="py-5 bg-white">
+    <div class="" data-aos="fade-up" data-aos-duration="1000">
+      <div class="p-4 pt-5 text-center text-white rounded bg-dark position-relative custom-card rounded-0">
+        <p class="mb-3 h5">أنشئ حسابك في منصة ساند لتتبع تبرعاتك بشفافية، بدون عمولة.</p>
+        <p class="small">شاهد أثر دعمك مباشرًا واطّلع على تحديثات المشاريع التي شاركت فيها، وكن دائمًا صانعًا للفرق.</p>
+        <a href="#" class="mt-3 btn btn-outline-light donate-btn-green">إنشاء حساب</a>
+        <div class="chevron-deco"></div>
+      </div>
+       <!-- صورة الزخرفة -->
+       <img src="../IMG/Group 4.png" alt="زخرفة" class="bottom-0 position-absolute start-50 translate-middle-x" style="width: 210px; margin-bottom: -13px;">
+    </div>
+  </section>
+<!-- ============================================== end  ============================================ -->
+
+<!-- ============================================== posttttt  ============================================ -->
+<div class="container py-5">
+  <div class="mb-4 text-center">
+    <h4 class="fw-bold">منشورات المتبرعين</h4>
+    <p class="text-muted">منشورات حقيقية، كتبها أصحاب الحاجة بأنفسهم، بشفافية وكرامة.</p>
+  </div>
+
+  <!-- سلايدر Swiper -->
+   <div class="position-relative">
+  <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+
+      <!-- البطاقة 1 -->
+      <div class="swiper-slide" data-aos="zoom-in" data-aos-duration="1000">
+        <div class="card">
+          <div class="position-relative">
+            <img src="../IMG/image 12.png" class="card-img-top" alt="صورة طفل" />
+            <span class="badge bg-primary badge-position">علاج</span>
+          </div>
+          <div class="card-body">
+            <h6 class="card-title fw-bold">نريد 500 شي لشراء مواد تموينية</h6>
+            <button class="mb-3 btn btn-details">اضغط لرؤية التفاصيل <i class="bi bi-arrow-left"></i></button>
+            <div class="mb-2 d-flex justify-content-between goal-text">
+              <span>الهدف: 500 شي</span>
+              <span>0%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar" style="width: 0%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- البطاقة 2 -->
+      <div class="swiper-slide" data-aos="fade-right" data-aos-duration="1000">
+        <div class="card">
+          <div class="position-relative">
+            <img src="../IMG/image 12.png" class="card-img-top" alt="صورة طفل" />
+            <span class="badge bg-warning text-dark badge-position">غذاء</span>
+          </div>
+          <div class="card-body">
+            <h6 class="card-title fw-bold">نريد 500 شي لشراء مواد تموينية</h6>
+            <button class="mb-3 btn btn-details">اضغط لرؤية التفاصيل <i class="bi bi-arrow-left"></i></button>
+            <div class="mb-2 d-flex justify-content-between goal-text">
+              <span>الهدف: 500 شي</span>
+              <span>50%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar" style="width: 50%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- البطاقة 3 -->
+      <div class="swiper-slide" data-aos="flip-left" data-aos-duration="1000">
+        <div class="card">
+          <div class="position-relative">
+            <img src="../IMG/image 12.png" class="card-img-top" alt="صورة طفل" />
+            <span class="badge bg-success badge-position">طعام</span>
+          </div>
+          <div class="card-body">
+            <h6 class="card-title fw-bold text-success">نريد 500 شي لشراء مواد تموينية</h6>
+            <button class="mb-3 btn btn-details">اضغط لرؤية التفاصيل <i class="bi bi-arrow-left"></i></button>
+            <div class="mb-2 d-flex justify-content-between goal-text">
+              <span>الهدف: 500 شي</span>
+              <span>10%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar" style="width: 10%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- البطاقة 3 -->
+      <div class="swiper-slide">
+        <div class="card">
+          <div class="position-relative">
+            <img src="../IMG/image 12.png" class="card-img-top" alt="صورة طفل" />
+            <span class="badge bg-success badge-position">طعام</span>
+          </div>
+          <div class="card-body">
+            <h6 class="card-title fw-bold text-success">نريد 500 شي لشراء مواد تموينية</h6>
+            <button class="mb-3 btn btn-details">اضغط لرؤية التفاصيل <i class="bi bi-arrow-left"></i></button>
+            <div class="mb-2 d-flex justify-content-between goal-text">
+              <span>الهدف: 500 شي</span>
+              <span>10%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar" style="width: 10%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- البطاقة 3 -->
+      <div class="swiper-slide">
+        <div class="card">
+          <div class="position-relative">
+            <img src="../IMG/image 12.png" class="card-img-top" alt="صورة طفل" />
+            <span class="badge bg-success badge-position">طعام</span>
+          </div>
+          <div class="card-body">
+            <h6 class="card-title fw-bold text-success">نريد 500 شي لشراء مواد تموينية</h6>
+            <button class="mb-3 btn btn-details">اضغط لرؤية التفاصيل <i class="bi bi-arrow-left"></i></button>
+            <div class="mb-2 d-flex justify-content-between goal-text">
+              <span>الهدف: 500 شي</span>
+              <span>10%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar" style="width: 10%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- البطاقة 3 -->
+      <div class="swiper-slide">
+        <div class="card">
+          <div class="position-relative">
+            <img src="../IMG/image 12.png" class="card-img-top" alt="صورة طفل" />
+            <span class="badge bg-success badge-position">طعام</span>
+          </div>
+          <div class="card-body">
+            <h6 class="card-title fw-bold text-success">نريد 500 شي لشراء مواد تموينية</h6>
+            <button class="mb-3 btn btn-details">اضغط لرؤية التفاصيل <i class="bi bi-arrow-left"></i></button>
+            <div class="mb-2 d-flex justify-content-between goal-text">
+              <span>الهدف: 500 شي</span>
+              <span>10%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar" style="width: 10%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- أزرار التنقل -->
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+
+    <!-- Pagination -->
+    <div class="mt-3 swiper-pagination"></div>
+  </div>
+</div>
+</div>
+<!-- ============================================== end  ============================================ -->
+
+
+
+<!-- ========================== قسم تواصل معنا =========================== -->
+<section class="contact-section" id="contact-section">
+  <div class="container" data-aos="fade-up" data-aos-duration="1000">
+    <h5 class="mb-3">تواصل معنا</h5>
+    <p class="mb-4 text-muted">نرحب باستفساراتكم، اقتراحاتكم، أو أي دعم تحتاجونه أثناء استخدام المنصة.</p>
+
+    <div class="contact-form">
+      <form>
+        <div class="mb-3 text-start">
+          <input type="text" class="form-control" placeholder="الاسم">
+        </div>
+        <div class="mb-3 text-start">
+          <input type="email" class="form-control" placeholder="البريد الالكتروني">
+        </div>
+        <div class="mb-3 text-start">
+          <textarea class="form-control" rows="4" placeholder=" رسالة"></textarea>
+        </div>
+        <button type="submit" class="btn btn-send ms-auto d-block">إرسال</button>
+      </form>
+    </div>
+  </div>
+</section>
+<!--   ======================== end =============================  -->
+
+<!-- ===== فوتر ===== -->
+<footer class="footer-custom" >
+  <div class="container">
+    <div class="text-center row align-items-center text-md-start gx-0 gy-3">
+
+      <!-- : روابط -->
+      <div class="flex-wrap gap-2 col-md-4 d-flex justify-content-center justify-content-md-end">
+        <a href="#" class="footer-link">Terms of Service</a>
+        <a href="#" class="footer-link">Privacy Policy</a>
+        <a href="#" class="footer-link">Contact Us</a>
+      </div>
+
+      <!-- الوسط: الأيقونات -->
+      <div class="col-md-4 d-flex justify-content-center">
+        <div class="flex-wrap gap-2 d-flex">
+          <a href="#" class="social-icon"><i class="bi bi-tiktok" ></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-whatsapp"></i></a>
+        </div>
+      </div>
+
+    <!-- : حقوق النشر -->
+      <div class="text-center col-md-4 text-md-start small">
+        &copy; Copyrights2025 Sanad.com, All Rights Reserved.
+      </div>
+
+    </div>
+  </div>
+</footer>
+<!-- =========================  end =============================  -->
+
+
+
+
+
+
+
+
+
+
+
+<!--bootstrap js   -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-HwwvtgBNo3bZJJLYd8oVXjrBZt8cqVSpeBNS5n7C8IVInixGAoxmnlMuBnhbgrkm" crossorigin="anonymous"></script>
+  <!-- ملفات JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>AOS.init();</script>
+  <!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<!-- تفعيل Swiper    -->
+<script>
+  const swiper = new Swiper(".mySwiper", {
+  slidesPerView: 1,
+  slidesPerGroup: 1,
+  spaceBetween: 20,
+  loop: true,
+  grabCursor: true,
+  autoplay: {
+    delay: 4000,
+    disableOnInteraction: false,
+  },
+  pagination: {
+    el: ".swiper-pagination",
+    clickable: true,
+  },
+  navigation: {
+    nextEl: ".swiper-button-next",
+    prevEl: ".swiper-button-prev",
+  },
+  breakpoints: {
+    768: {
+      slidesPerView: 2,
+      slidesPerGroup: 2,
+    },
+    992: {
+      slidesPerView: 3,
+      slidesPerGroup: 3,
+    },
+  },
+});
+</script>
+<!-- ملف JS   -->
+<script src="script.js"></script>
+</body>
+</html>

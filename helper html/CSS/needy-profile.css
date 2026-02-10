@@ -1,0 +1,245 @@
+.main-content {
+  width: 80%;
+  margin: auto;
+  min-height: 100vh;
+}
+
+.gradient {
+  height: 200px;
+  background: linear-gradient(135deg, #4caf50, #e1a846);
+}
+
+.profile-section {
+  transform: translateY(-100px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+  z-index: 1;
+
+  .avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    overflow: hidden;
+    position: relative;
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .pencil-edit {
+      position: absolute;
+      bottom: 20px;
+      right: 20px;
+      background: #fff;
+      border-radius: 50%;
+      padding: 5px 8px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      cursor: pointer;
+
+      i {
+        color: #4caf50;
+      }
+    }
+  }
+
+  .profile-details {
+    text-align: center;
+
+    .profile-details-card {
+      background: #f4faf5;
+      border: 2px solid #8493855c;
+      width: 450px;
+      border-radius: 8px;
+      padding: 40px 20px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+      label {
+        color: var(--bodyfont);
+      }
+    }
+  }
+}
+
+/* ======================= Donations Statistics Styles ======================== */
+.donations-statistics {
+  padding: 40px 20px;
+  margin-left: auto;
+  margin-top: -50px;
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+
+  .container {
+    max-width: 900px;
+    margin-left: auto;
+  }
+
+  .statistics-header {
+    text-align: start;
+    margin-bottom: 50px;
+
+    h4 {
+      color: #2c3e50;
+      font-weight: 600;
+      font-size: 1.8rem;
+      margin: 0;
+    }
+  }
+
+  .donations-header {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1.5fr 1.5fr;
+    gap: 20px;
+    margin-bottom: 20px;
+    padding: 0 10px;
+
+    .header-item {
+      text-align: center;
+      font-weight: 600;
+      color: #34495e90;
+      font-size: 1.1rem;
+      padding: 10px 0;
+    }
+  }
+
+  .donations-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .donation-card {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1.5fr 1.5fr;
+    gap: 20px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e8f5e8;
+    align-items: center;
+    transition: all 0.3s ease;
+
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 15px rgba(76, 175, 80, 0.15);
+    }
+
+    .donation-number {
+      text-align: center;
+      font-size: 1.2rem;
+      color: #4caf50;
+      padding: 12px;
+      border-radius: 8px;
+      width: 50px;
+      height: 50px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto;
+    }
+
+    .donor-name {
+      text-align: center;
+      font-weight: 600;
+      color: #2c3e50;
+      font-size: 1.1rem;
+    }
+
+    .donation-amount {
+      text-align: center;
+      font-size: 1.2rem;
+      padding: 8px 15px;
+      border-radius: 6px;
+      margin: 0 auto;
+      width: fit-content;
+    }
+
+    .donation-date {
+      text-align: center;
+      color: #7f8c8d;
+      font-size: 1rem;
+      font-weight: 500;
+    }
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .donations-statistics {
+    padding: 20px 10px;
+
+    .donations-header {
+      grid-template-columns: 1fr;
+      gap: 10px;
+      text-align: center;
+
+      .header-item {
+        display: none; /* Hide headers on mobile, use labels instead */
+      }
+    }
+
+    .donation-card {
+      grid-template-columns: 1fr;
+      gap: 15px;
+      text-align: center;
+      padding: 20px 15px;
+
+      .donation-number {
+        margin: 0 auto 10px;
+      }
+
+      .donor-name {
+        font-size: 1.2rem;
+        margin-bottom: 10px;
+
+        &:before {
+          content: "المتبرع: ";
+          font-weight: 400;
+          color: #7f8c8d;
+        }
+      }
+
+      .donation-amount {
+        margin: 10px auto;
+
+        &:before {
+          content: "المبلغ: ";
+          font-weight: 400;
+          color: #7f8c8d;
+        }
+      }
+
+      .donation-date {
+        &:before {
+          content: "التاريخ: ";
+          font-weight: 400;
+          color: #7f8c8d;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .donations-statistics {
+    .statistics-header h4 {
+      font-size: 1.5rem;
+    }
+
+    .donation-card {
+      padding: 15px;
+
+      .donation-amount {
+        font-size: 1.1rem;
+      }
+    }
+  }
+}

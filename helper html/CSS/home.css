@@ -1,0 +1,316 @@
+/* start header */
+
+/* الأزرار */
+.donate-btn-green {
+  background-color: #4caf50;
+  color: white;
+  border-radius: 20px;
+  padding: 8px 20px;
+  font-weight: bold;
+  border: none;
+}
+/* زر تبرع متفاعل */
+.donate-btn-green:hover {
+  background-color: #218838 !important;
+  box-shadow: 0 4px 15px rgba(0, 128, 0, 0.3);
+  color: white;
+}
+
+.donate-btn-orange {
+  background-color: #f47824;
+  color: white;
+  border-radius: 20px;
+  padding: 10px 24px;
+  font-weight: bold;
+  border: none;
+}
+/* زر تبرع متفاعل */
+.donate-btn-orange:hover {
+  background-color: #eb792e !important;
+  box-shadow: 0 4px 15px rgba(0, 128, 0, 0.3);
+  color: white;
+}
+
+/* اللغة */
+.lang-switch .lang {
+  text-decoration: none;
+  color: #888;
+  font-weight: 500;
+}
+
+.lang-switch .lang.active {
+  color: #000;
+  font-weight: 700;
+}
+
+/* القائمة */
+.nav-link.active {
+  color: #4caf50 !important;
+  font-weight: bold;
+}
+
+.navbar-nav .nav-item {
+  padding-right: 0.5rem;
+  padding-left: 0.5rem;
+  font-size: 18px;
+}
+/* end header */
+
+/* start section */
+
+.main-container {
+  padding: 2rem;
+  width: 70%;
+  margin: auto;
+  margin-top: 5rem;
+}
+
+.title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  h4 {
+    color: var(--bodyfont);
+  }
+
+  .filters-container {
+    position: relative;
+  }
+
+  .filters {
+    position: absolute;
+    top: 50px;
+    left: 0;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: rgb(255, 251, 251);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 240%;
+    .filters-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      h6 {
+        color: var(--bodyfont);
+      }
+    }
+
+    .filters-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+
+      /* custom checkbox, bg-var orange when checked and the check mark is white, when not checked empty white with orange border */
+      input {
+        appearance: none;
+        background-color: white;
+        border: 1px solid var(--orange);
+        border-radius: 5px;
+        width: 20px;
+        height: 20px;
+        outline: none;
+        cursor: pointer;
+
+        &:checked {
+          background-color: var(--orange);
+          border: 1px solid var(--orange);
+          &::after {
+            content: "";
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 10px;
+            height: 10px;
+            background-color: white;
+            border-radius: 50%;
+          }
+        }
+      }
+    }
+    button {
+      background-color: var(--orange);
+      padding: 0.5rem 1rem;
+      font-size: 1em;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      width: 80%;
+      margin: 0 auto;
+      text-align: center;
+    }
+  }
+  button {
+    background: none;
+    border: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    padding: 0.5rem 1rem;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+}
+
+/* Post Card */
+
+.posts-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.post-card {
+  padding: 1.5rem;
+  margin-top: 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  border-bottom: 1px solid #f2ecec;
+}
+
+.post-content {
+  flex: 1;
+}
+
+.right-container {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* user info */
+.post-user {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  min-width: 220px;
+}
+
+.user-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.user-name {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.user-role {
+  font-size: 13px;
+  color: #777;
+}
+
+/* donate info */
+
+.goal-container {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  flex-direction: column;
+  align-items: start;
+  justify-content: start;
+  width: 100%;
+}
+
+.goal-title {
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.goal-range-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+.goal-range {
+  background-color: #f9ecec;
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+  height: 10px;
+}
+
+.goal-rang-inner {
+  height: 100%;
+  position: absolute;
+  border-radius: 20%;
+  right: 0;
+  top: 0;
+  background-color: var(--orange);
+  width: 10%;
+}
+
+.goal-percentage-amount {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.goal-percentage {
+  bottom: 0;
+  right: 0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.146);
+  padding: 0.2rem 0.6rem;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.goal-btn {
+  background-color: #4caf50;
+  color: white;
+  border-radius: 5px;
+  padding: 10px 30px;
+  font-size: 20px;
+  border: none;
+}
+
+.post-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 0.8rem;
+}
+
+.post-text {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 0.8rem;
+  line-height: 1.8;
+  max-width: 600px;
+}
+
+.post-link {
+  color: #4a7bff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.post-link:hover {
+  text-decoration: underline;
+}
+
+.more-img-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  img {
+    border-radius: 20px;
+  }
+
+  a {
+    font-size: 20px;
+  }
+}

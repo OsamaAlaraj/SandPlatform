@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Custom CSS files -->
+    <link rel="stylesheet" href="../CSS/globle.css" />
+    <link rel="stylesheet" href="../CSS/forms.style.css" />
+    <link rel="stylesheet" href="../CSS/register.style.css" />
+
+    <!-- Arabic font links -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>تسجيل محتاج - منصة سائد</title>
+  </head>
+  <body>
+    <!-- Main container -->
+    <div class="main-container">
+      <!-- Header section with back button and language switcher -->
+      <div id="header">
+        <a href="land.html" class="back-link">➔ عودة</a>
+        <div class="lang-switch">EN</div>
+      </div>
+
+      <!-- Needy person registration form container -->
+      <div class="form-container">
+        <h1 class="form-title">مرحبا بك في منصة سائد</h1>
+        <p class="form-subtitle">
+          دخولك هو الخطوة الاولى لإحداث فرق...ساند في خدمتك, لصنع الخير معا.
+        </p>
+
+        <!-- Registration form -->
+        <form>
+          <!-- Name input field -->
+          <div class="form-group">
+            <input
+              type="text"
+              class="form-input"
+              placeholder="الاسم"
+              required
+            />
+          </div>
+
+          <!-- Email input field -->
+          <div class="form-group">
+            <input
+              type="email"
+              class="form-input"
+              placeholder="البريد الالكتروني"
+              required
+            />
+          </div>
+
+          <!-- Phone number input field -->
+          <div class="form-group">
+            <input
+              type="number"
+              class="form-input"
+              placeholder="رقم الموبايل"
+              required
+            />
+          </div>
+
+          <!-- Birth date input field -->
+          <div class="form-group">
+            <input
+              type="text"
+              class="form-input"
+              placeholder="تاريخ الميلاد"
+              required
+            />
+          </div>
+
+          <!-- Password input field with toggle visibility -->
+          <div class="form-group password-container">
+            <input
+              type="password"
+              class="form-input"
+              placeholder="كلمة المرور"
+              required
+            />
+            <span class="password-toggle">👁</span>
+          </div>
+
+          <!-- Submit button -->
+          <button type="submit" class="submit-btn">انشاء حساب</button>
+        </form>
+
+        <!-- Link to login page -->
+        <div class="form-link">
+          هل لديك حساب بالفعل؟ <a href="login.html">تسجيل الدخول</a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

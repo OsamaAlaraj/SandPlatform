@@ -1,0 +1,251 @@
+.main-content {
+  width: 80%;
+  margin: auto;
+  min-height: 100vh;
+}
+
+.gradient {
+  height: 200px;
+  background: linear-gradient(135deg, #4caf50, #e1a846);
+}
+
+.profile-section {
+  transform: translateY(-100px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+  z-index: 1;
+
+  .avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    overflow: hidden;
+    position: relative;
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .pencil-edit {
+      position: absolute;
+      bottom: 20px;
+      right: 20px;
+      background: #fff;
+      border-radius: 50%;
+      padding: 5px 8px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      cursor: pointer;
+
+      i {
+        color: #4caf50;
+      }
+    }
+  }
+
+  .profile-details {
+    text-align: center;
+
+    .profile-details-card {
+      background: #f4faf5;
+      border: 2px solid #8493855c;
+      width: 450px;
+      border-radius: 8px;
+      padding: 40px 20px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+      label {
+        color: var(--bodyfont);
+      }
+    }
+  }
+}
+
+/* ======================= Campaign Section Styles ======================== */
+.campaign-section {
+  margin-top: -50px;
+  padding: 40px 20px;
+  display: flex;
+  align-items: start;
+  justify-content: start;
+  max-width: 800px;
+
+  .campaign-card {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+  }
+
+  .campaign-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 25px;
+
+    .publisher-label {
+      font-size: 1.2rem;
+      font-weight: 600;
+    }
+
+    .publisher-name {
+      color: #4caf50;
+      font-weight: 600;
+      font-size: 1.1rem;
+    }
+  }
+
+  .campaign-content {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: flex-start;
+
+    .campaign-info {
+      flex: 1;
+
+      .campaign-title {
+        color: #2c3e50;
+        font-weight: 700;
+        font-size: 1.4rem;
+        margin-bottom: 15px;
+        line-height: 1.3;
+      }
+
+      .campaign-description {
+        color: #555;
+        line-height: 1.6;
+        margin-bottom: 25px;
+        font-size: 1rem;
+      }
+
+      /* Goal/Progress styles - reusing from home.css */
+      .goal-container {
+        display: flex;
+        margin-top: 10px;
+        align-items: flex-start;
+        gap: 15px;
+        flex-direction: column;
+        width: 100%;
+        max-width: 400px;
+      }
+
+      .goal-title {
+        font-weight: bold;
+        font-size: 0.95rem;
+        color: #2c3e50;
+      }
+
+      .goal-range-container {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+      }
+
+      .goal-range {
+        background-color: #f9ecec;
+        border-radius: 10px;
+        overflow: hidden;
+        position: relative;
+        width: 100%;
+        height: 12px;
+      }
+
+      .goal-rang-inner {
+        height: 100%;
+        position: absolute;
+        border-radius: 10px;
+        right: 0;
+        top: 0;
+        background-color: #f47824;
+        width: 10%;
+      }
+
+      .goal-percentage-amount {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .goal-percentage {
+        background: white;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        padding: 0.3rem 0.8rem;
+        border-radius: 8px;
+        font-weight: 600;
+        color: #f47824;
+        border: 1px solid #f9ecec;
+      }
+
+      .goal-amount {
+        font-weight: 700;
+        color: #2c3e50;
+        font-size: 1.1rem;
+      }
+    }
+
+    .campaign-image {
+      flex-shrink: 0;
+      width: 300px;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      }
+    }
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .campaign-section {
+    padding: 20px 10px;
+
+    .campaign-card {
+      padding: 20px;
+    }
+
+    .campaign-content {
+      flex-direction: column;
+      gap: 20px;
+
+      .campaign-image {
+        width: 100%;
+
+        img {
+          height: 200px;
+        }
+      }
+    }
+
+    .campaign-header {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+
+      .publisher-name {
+        font-size: 1rem;
+      }
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .campaign-section {
+    .campaign-card {
+      padding: 15px;
+    }
+
+    .campaign-content .campaign-info .campaign-title {
+      font-size: 1.2rem;
+    }
+  }
+}

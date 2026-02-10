@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Custom CSS files -->
+    <link rel="stylesheet" href="../CSS/globle.css" />
+    <link rel="stylesheet" href="../CSS/verification.style.css" />
+
+    <!-- Arabic font links -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>التحقق من الهوية - منصة سائد</title>
+  </head>
+  <body>
+    <!-- Main container -->
+    <div class="main-container">
+      <!-- Header with back button and language switch -->
+      <div id="header">
+        <a href="register-donor.html" class="back-link">➔ عودة</a>
+        <div class="lang-switch">EN</div>
+      </div>
+
+      <!-- Main form container -->
+      <div class="form-container">
+        <h1 class="form-title">التحقق من الهوية</h1>
+
+        <!-- Verification form -->
+        <form>
+          <!-- Radio button selection for verification method -->
+          <div class="verification-method">
+            <h3 class="method-title">اختر طريقة التحقق</h3>
+
+            <div class="radio-group">
+              <!-- ID verification option -->
+              <div class="radio-option">
+                <input
+                  type="radio"
+                  id="existing-verification"
+                  name="verification-method"
+                  value="existing"
+                />
+                <label for="existing-verification">
+                  <span class="radio-custom"></span>
+                  هوية
+                </label>
+              </div>
+
+              <!-- Video verification option (default selected) -->
+              <div class="radio-option">
+                <input
+                  type="radio"
+                  id="new-verification"
+                  name="verification-method"
+                  value="new"
+                  checked
+                />
+                <label for="new-verification">
+                  <span class="radio-custom"></span>
+                  تصوير فيديو
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- ID upload section (shown when "هوية" is selected) -->
+          <div
+            class="upload-section"
+            id="idUploadSection"
+            style="display: none"
+          >
+            <h3 class="upload-title">تحميل صور الهوية</h3>
+            <p class="upload-subtitle">
+              الرجاء تحميل صور واضحة للوجه الأمامي والخلفي لبطاقة الهوية
+            </p>
+
+            <!-- Container for side-by-side ID uploads -->
+            <div class="id-upload-container">
+              <!-- Front side upload -->
+              <div class="upload-area id-upload">
+                <div class="upload-icon">
+                  <!-- Upload icon SVG -->
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M7 10V9C7 6.79086 8.79086 5 11 5H13C15.2091 5 17 6.79086 17 9V10"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M12 15V11"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M10 13L12 11L14 13"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M5 12V19C5 20.1046 5.89543 21 7 21H17C18.1046 21 19 20.1046 19 19V12"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+                <p class="upload-text">الوجه الأمامي</p>
+                <input type="file" id="frontIdInput" accept="image/*" hidden />
+              </div>
+
+              <!-- Back side upload -->
+              <div class="upload-area id-upload">
+                <div class="upload-icon">
+                  <!-- Upload icon SVG -->
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M7 10V9C7 6.79086 8.79086 5 11 5H13C15.2091 5 17 6.79086 17 9V10"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M12 15V11"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M10 13L12 11L14 13"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M5 12V19C5 20.1046 5.89543 21 7 21H17C18.1046 21 19 20.1046 19 19V12"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+                <p class="upload-text">الوجه الخلفي</p>
+                <input type="file" id="backIdInput" accept="image/*" hidden />
+              </div>
+            </div>
+          </div>
+
+          <!-- Video upload section (shown when "تصوير فيديو" is selected) -->
+          <div class="upload-section" id="videoUploadSection">
+            <h3 class="upload-title">تحميل الفيديو</h3>
+            <p class="upload-subtitle">
+              الرجاء تحميل الفيديو بصورة واضحة تثبت هويتك
+            </p>
+
+            <!-- Video file upload area -->
+            <div class="upload-area" id="uploadArea">
+              <div class="upload-icon">
+                <!-- Upload icon SVG -->
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M7 10V9C7 6.79086 8.79086 5 11 5H13C15.2091 5 17 6.79086 17 9V10"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M12 15V11"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M10 13L12 11L14 13"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M5 12V19C5 20.1046 5.89543 21 7 21H17C18.1046 21 19 20.1046 19 19V12"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <p class="upload-text">تحميل الملف</p>
+              <input type="file" id="fileInput" accept="video/*" hidden />
+            </div>
+          </div>
+
+          <!-- Form submit button -->
+          <div class="submit-btn-container">
+            <button type="submit" class="submit-btn">إرسال</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- JavaScript for handling verification method selection and file uploads -->
+    <script>
+      // JavaScript for handling verification method selection and file uploads
+
+      // Get DOM elements for radio buttons and upload sections
+      const existingVerification = document.getElementById(
+        "existing-verification"
+      );
+      const newVerification = document.getElementById("new-verification");
+      const idUploadSection = document.getElementById("idUploadSection");
+      const videoUploadSection = document.getElementById("videoUploadSection");
+
+      // Get upload area elements for click handling
+      const frontIdUpload =
+        document.querySelector("#frontIdInput").parentElement;
+      const backIdUpload = document.querySelector("#backIdInput").parentElement;
+      const videoUpload = document.getElementById("uploadArea");
+
+      // Function to toggle between ID and video upload sections
+      function handleVerificationChange() {
+        if (existingVerification.checked) {
+          // Show ID upload, hide video upload
+          idUploadSection.style.display = "block";
+          videoUploadSection.style.display = "none";
+        } else {
+          // Show video upload, hide ID upload
+          idUploadSection.style.display = "none";
+          videoUploadSection.style.display = "block";
+        }
+      }
+
+      // Add event listeners for radio button changes
+      existingVerification.addEventListener("change", handleVerificationChange);
+      newVerification.addEventListener("change", handleVerificationChange);
+
+      // Handle file upload area clicks to trigger file input
+      frontIdUpload.addEventListener("click", () => {
+        document.getElementById("frontIdInput").click();
+      });
+
+      backIdUpload.addEventListener("click", () => {
+        document.getElementById("backIdInput").click();
+      });
+
+      videoUpload.addEventListener("click", () => {
+        document.getElementById("fileInput").click();
+      });
+
+      // Initialize the correct section display on page load
+      handleVerificationChange();
+    </script>
+  </body>
+</html>

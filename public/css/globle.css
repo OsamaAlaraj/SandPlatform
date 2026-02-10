@@ -1,0 +1,42 @@
+:root{
+  --bodyfont :#4CAF50 ;
+  --orange :#F47824;
+  --black:#0000;
+  --white:#F5F5F5;
+  
+}
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #ffffff;
+  color: #333;
+}
+.containar {
+  width: 90%;
+  margin: auto;
+}
+*{
+  margin: 0;
+  padding: 0;
+}
+html{
+  font-family: system-ui, -apple-system;
+  box-sizing: border-box;  /*عشان لما اعمل العرض يضل تابت ما يزيد ولا يقل مع اي امر تاني انا بحطه*/ 
+  scroll-behavior: smooth;
+}
+*,*::before, *::after{
+  box-sizing: inherit;
+}
+a,button{
+  all: unset; /* الغاء جميغ اعدادات الازرار والروابط*/
+  display: inline-block;
+  transition: 0.2s;
+}
+button:active , a:active{
+  scale: 0.9; 
+}
+button:hover , a:hover{
+  cursor: pointer;
+}
+li{
+  list-style: none;
+}
